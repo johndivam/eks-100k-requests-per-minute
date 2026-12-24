@@ -1,0 +1,5 @@
+image: form-app:v1
+appKey: ""
+dbPassword: secret
+replicas: 2
+workers: 1
