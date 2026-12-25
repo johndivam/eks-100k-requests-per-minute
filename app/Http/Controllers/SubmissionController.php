@@ -12,7 +12,7 @@ class SubmissionController extends Controller
         return view('welcome');
     }
 
-    public function store(Request $request): JsonResponse
+    public function store(Request $request)
     {
         $data = $request->validate([
             'name' => 'required|string|max:100',

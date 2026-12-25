@@ -1,3 +1,3 @@
 apiVersion: v2
-name: form-app
+name: eks-100k
 version: 0.1.0
