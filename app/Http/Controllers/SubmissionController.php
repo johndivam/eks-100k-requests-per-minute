@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Jobs\StoreSubmission;
+use App\Models\Submission;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 
@@ -25,4 +26,10 @@ class SubmissionController extends Controller
 
         return back()->with('success', 'Thank you! Your message has been received.');
     }
+
+    public function submissions(){
+        return Submission::get();
+    }
+            
+
 }

@@ -58,6 +58,6 @@
 
       <button type="submit">Send message</button>
     </form>
-  </main>
+   </main>
 </body>
 </html>
