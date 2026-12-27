@@ -1,8 +1,6 @@
 image:
   repository: ghcr.io/johndivam/eks-100k-requests-per-minute
   tag: latest
-appKey: ""
-dbPassword: secret
 replicas: 1
 workers: 1
 mysqlStorage: 1Gi

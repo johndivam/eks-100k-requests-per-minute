@@ -16,3 +16,4 @@ data:
   SESSION_DRIVER: redis
   CACHE_STORE: redis
   REDIS_PORT: "6379"
+  REDIS_CLIENT: phpredis

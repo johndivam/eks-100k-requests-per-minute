@@ -22,7 +22,7 @@ spec:
             - configMapRef:
                 name: laravel-config
             - secretRef:
-                name: laravel-secret
+                name: laravel-env-secret
           resources:
             requests:
               cpu: 100m

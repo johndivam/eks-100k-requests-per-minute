@@ -28,7 +28,7 @@ class SubmissionController extends Controller
     }
 
     public function submissions(){
-        return Submission::get();
+        return Submission::latest()->paginate(100);
     }
             
 

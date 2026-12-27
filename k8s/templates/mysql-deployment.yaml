@@ -15,14 +15,14 @@ spec:
           image: mysql:8.4
           ports: [{ containerPort: 3306 }]
           env:
-            - { name: MYSQL_DATABASE, value: app }
-            - { name: MYSQL_USER, value: app }
+            - { name: MYSQL_DATABASE, value: eks_100k }
+            - { name: MYSQL_USER, value: admin_db }
             - name: MYSQL_PASSWORD
               valueFrom:
-                secretKeyRef: { name: laravel-secret, key: DB_PASSWORD }
+                secretKeyRef: { name: laravel-env-secret, key: DB_PASSWORD }
             - name: MYSQL_ROOT_PASSWORD
               valueFrom:
-                secretKeyRef: { name: laravel-secret, key: DB_PASSWORD }
+                secretKeyRef: { name: laravel-env-secret, key: DB_PASSWORD }
           volumeMounts:
             - { name: data, mountPath: /var/lib/mysql, subPath: mysql }
           readinessProbe:
