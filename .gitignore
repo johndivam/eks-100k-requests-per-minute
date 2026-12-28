@@ -29,3 +29,12 @@ Thumbs.db
 **/caddy
 frankenphp
 frankenphp-worker.php
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+*.tfplan
+crash.log
+*.tfvars
